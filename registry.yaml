@@ -33,9 +33,9 @@ addons:
       - '27607724'
       - '27607754'
       - '27607776'
-    repository: https://github.com/barebaric/rayforge-addon-deepnest
+    repository: https://github.com/rayforge-org/rayforge-addon-deepnest
     screenshots:
-    - https://raw.githubusercontent.com/barebaric/rayforge-addon-deepnest/v1.7.1/media/screenshot.webp
+    - https://raw.githubusercontent.com/rayforge-org/rayforge-addon-deepnest/v1.7.1/media/screenshot.webp
     latest_stable: v1.7.1
     versions:
     - version: v1.7.1
@@ -132,7 +132,7 @@ addons:
       email: you@invalid.com
     license:
       name: MIT
-    repository: https://github.com/barebaric/rayforge-addon-template
+    repository: https://github.com/rayforge-org/rayforge-addon-template
     latest_stable: v0.0.8
     versions:
     - version: v0.0.8
@@ -153,9 +153,9 @@ addons:
       email: noreply@rayforge.org
     license:
       name: MIT
-    repository: https://github.com/barebaric/rayforge-addon-projector
+    repository: https://github.com/rayforge-org/rayforge-addon-projector
     screenshots:
-    - https://raw.githubusercontent.com/barebaric/rayforge-addon-projector/v1.7.1/screenshots/screenshot.webp
+    - https://raw.githubusercontent.com/rayforge-org/rayforge-addon-projector/v1.7.1/screenshots/screenshot.webp
     latest_stable: v1.7.1
     versions:
     - version: v1.7.1
@@ -208,9 +208,9 @@ addons:
       - '27607724'
       - '27607754'
       - '27607776'
-    repository: https://github.com/barebaric/rayforge-addon-smart-stock
+    repository: https://github.com/rayforge-org/rayforge-addon-smart-stock
     screenshots:
-    - https://raw.githubusercontent.com/barebaric/rayforge-addon-smart-stock/v1.6.2/screenshots/screenshot.png
+    - https://raw.githubusercontent.com/rayforge-org/rayforge-addon-smart-stock/v1.6.2/screenshots/screenshot.png
     latest_stable: v1.6.2
     versions:
     - version: v1.6.2

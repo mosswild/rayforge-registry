@@ -15,7 +15,7 @@ Ensure that you use our template, because it sets up the repository
 structure and metadata file that the registry expects.
 
 ```bash
-git clone https://github.com/barebaric/rayforge-addon-template.git
+git clone https://github.com/rayforge-org/rayforge-addon-template.git
 ```
 
 Then adapt to create your package!
